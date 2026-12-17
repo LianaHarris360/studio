@@ -228,9 +228,9 @@ pycountry==26.2.16
     # via -r requirements.in
 pycparser==3.0
     # via cffi
-pydantic==2.13.4
+pydantic==2.14.4
     # via -r requirements.in
-pydantic-core==2.46.4
+pydantic-core==2.50.5
     # via pydantic
 pyparsing==3.3.2
     # via httplib2
@@ -278,7 +278,7 @@ sqlparse==0.4.1
     # via django
 stripe==5.5.0
     # via -r requirements.in
-typing-extensions==4.15.0
+typing-extensions==4.16.0
     # via
     #   cryptography
     #   exceptiongroup
@@ -287,7 +287,7 @@ typing-extensions==4.15.0
     #   pydantic-core
     #   referencing
     #   typing-inspection
-typing-inspection==0.4.2
+typing-inspection==0.4.5
     # via pydantic
 tzdata==2025.2
     # via kombu
